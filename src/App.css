@@ -1,0 +1,5 @@
+/* Main application styles */
+@theme {
+  --color-primary: #2e7d32; /* Farming green */
+  --color-secondary: #fbc02d; /* Sunlight yellow */
+}
